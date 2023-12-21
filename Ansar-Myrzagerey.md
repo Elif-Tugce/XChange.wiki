@@ -34,6 +34,8 @@
 * Got added to project repository
 * Started implementing my part
 ### Week 14:
-* Implemented my part of the code
-
-
+* Implemented my part of the code 
+* Helped with code, testing and debugging
+### Week 15:
+* Contributed in demo presentation
+* Finished the detailed design report v2
