@@ -45,6 +45,13 @@
 * Started working on the parts related to graphs and found libraries
 
 ### Week 14:
-
+* Connected the database authentication methods to the Sign In, Sign Up and Forgot Password pages
+* Connected the API methods to the UI and completed the currency conversion in the Convert currency page
+* Added the information boxes to the Conver Currency page and connected it with the database methods
 
 ### Week 15:
+* Added the dark mode functionality to the Settings
+* Made the save button in the My Graphs page functional
+* Contributed to adding the user's graphs to the table in the My Graphs page
+* Contributed to the project demo presentation
+* Contributed to the Detailed Design V2 report
