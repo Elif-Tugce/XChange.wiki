@@ -1,3 +1,4 @@
+# Personal Project Log
 ###  Week 1:
 * Decided on group members
 ###  Week 2:
